@@ -10,6 +10,10 @@ const InvitationSchema = new mongoose.Schema(
     venue: { type: String },
     address: { type: String },
     map: { type: String },
+    coupleImage: {
+      type: String,
+      default: "",
+    },
     slug: { type: String, required: true, unique: true },
   },
   { timestamps: true },

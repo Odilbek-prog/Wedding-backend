@@ -16,6 +16,7 @@ app.use(express.json());
 
 app.use("/api/auth", authRoutes);
 app.use("/api/invitations", invitationRoutes);
+app.use("/uploads", express.static("uploads"));
 
 // Parolni o'zgartirish uchun yangi maxsus API
 app.post("/api/admin/change-password", async (req, res) => {
