@@ -17,7 +17,7 @@ const fileFilter = (req, file, cb) => {
   if (file.mimetype.startsWith("image/")) {
     cb(null, true);
   } else {
-    cb(new Error("Faqat rasm yuklash mumkin"));
+    cb(new Error("Faqat rasm yuklash mumkin."));
   }
 };
 
